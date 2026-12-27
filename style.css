@@ -53,6 +53,14 @@ footer .wrap{display:flex;flex-direction:column;gap:8px}
 .doc p,.doc li{color:var(--soft);margin-top:12px}
 .doc ul{padding-left:22px}
 .doc a{color:var(--accent)}
+.doc h3{font-size:20px;margin:32px 0 8px}
+.doc h4{font-size:17px;margin:24px 0 6px}
+.doc strong{color:var(--text)}
+.doc ul ul{margin-top:4px}
+.doc .table{overflow-x:auto;margin-top:16px}
+.doc table{border-collapse:collapse;font-size:15px;min-width:560px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--soft)}
+.doc th{color:var(--text);background:var(--card)}
 .updated{color:var(--dim);font-size:14px}
 footer nav{gap:20px}footer nav a{color:var(--dim)}
 
